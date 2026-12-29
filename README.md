@@ -41,13 +41,13 @@ A selection of projects. Some are still evolving; that's part of the process.
 ### 04 / Tools on the desk
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-1d2421?style=flat-square&logo=javascript&logoColor=d7f36a" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-1d2421?style=flat-square&logo=typescript&logoColor=8da2ff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-1d2421?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-1d2421?style=flat-square&logo=nodedotjs&logoColor=d7f36a" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Supabase-1d2421?style=flat-square&logo=supabase&logoColor=3ecf8e" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Linux-1d2421?style=flat-square&logo=linux&logoColor=f1eee6" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-1d2421?style=flat-square&logo=git&logoColor=f06b3f" alt="Git" />
+  <img src="https://img.shields.io/badge/JavaScript-24332B?style=flat-square&logo=javascript&logoColor=DCE7D8" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-24332B?style=flat-square&logo=typescript&logoColor=B8C9E0" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-24332B?style=flat-square&logo=react&logoColor=9DD9E8" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-24332B?style=flat-square&logo=nodedotjs&logoColor=B6CC83" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Supabase-24332B?style=flat-square&logo=supabase&logoColor=8ED4B1" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Linux-24332B?style=flat-square&logo=linux&logoColor=DCE7D8" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-24332B?style=flat-square&logo=git&logoColor=D97855" alt="Git" />
 </p>
 
 ### 05 / The other side
